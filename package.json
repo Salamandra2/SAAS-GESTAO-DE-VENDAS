@@ -1,0 +1,21 @@
+{
+  "name": "saas-gestao-vendas",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "infra:up": "docker compose -f docker/docker-compose.yml up -d",
+    "infra:down": "docker compose -f docker/docker-compose.yml down",
+    "dev:api": "pnpm --filter @saas/api dev",
+    "dev:web": "pnpm --filter @saas/web dev",
+    "build:web": "pnpm --filter @saas/web build",
+    "test:api": "pnpm --filter @saas/api test",
+    "db:migrate": "pnpm --filter @saas/api db:migrate",
+    "db:deploy": "pnpm --filter @saas/api db:deploy",
+    "db:seed": "pnpm --filter @saas/api db:seed",
+    "db:studio": "pnpm --filter @saas/api db:studio",
+    "db:reset": "pnpm --filter @saas/api db:reset"
+  }
+}

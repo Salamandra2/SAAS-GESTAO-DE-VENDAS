@@ -1,0 +1,6 @@
+{
+  "/(protected)/clientes/page": "app/(protected)/clientes/page.js",
+  "/(protected)/financeiro/page": "app/(protected)/financeiro/page.js",
+  "/(protected)/promocoes/page": "app/(protected)/promocoes/page.js",
+  "/(protected)/pedidos/page": "app/(protected)/pedidos/page.js"
+}
